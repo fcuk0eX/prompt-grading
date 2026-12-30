@@ -1,0 +1,5 @@
+criterion,question,score_1_to_5,notes
+instruction_following,"Did the output do what the prompt asked, in the form it asked for? 1 = no, 5 = fully",,
+accuracy,"Are the facts, names and figures correct? 1 = several wrong, 5 = all correct",,
+usefulness,"Could the intended reader act on this without more work? 1 = no, 5 = yes",,
+clarity,"Is it clear, ordered and free of filler? 1 = no, 5 = yes",,

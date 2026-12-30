@@ -1,0 +1,11 @@
+Here is an ordered path from fundamentals to red teaming.
+
+1. TryHackMe, Linux and networking rooms (free). Covers the command line, TCP/IP and how services are exposed. It comes first because every later attack depends on reading traffic and the filesystem.
+2. PortSwigger Web Security Academy (free). Covers web application attacks such as SQL injection and XSS. It sits after the basics because it assumes you understand HTTP requests and responses.
+3. OWASP Web Security Testing Guide (free). Covers a structured methodology for web pentests. It comes after the labs so you can match each test step to something you have already done.
+4. Hack The Box Academy (free tier, paid tier). Covers guided pentest modules across network and Active Directory. It builds on the web work, which is why it sits here before red team material.
+5. Offensive Security PEN-200 course (paid). Covers the full pentest methodology and a hands-on exam. It is a prerequisite for the red team material that follows.
+6. MITRE ATT&CK knowledge base (free). Covers adversary tactics and techniques for red team planning. It comes after pentesting because it is the vocabulary you use once you are running campaigns.
+7. Use the roadmap in /offensive-exploit-dev-course for the advanced stage (free). Covers memory corruption and shellcode. It comes last because it needs C and debugger skills from the earlier stages.
+
+Check each link and price before you enrol, because course pages change often.

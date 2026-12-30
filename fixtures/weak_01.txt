@@ -1,0 +1,5 @@
+Here are some resources.
+
+1. [Resource name] - good for learning hacking.
+2. Hack any website you find to practise.
+3. Watch some videos on YouTube about red teaming, then exploit development.

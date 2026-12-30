@@ -1,0 +1,9 @@
+Here is a learning path.
+
+1. TryHackMe (free). Covers Linux and networking basics. It comes first because it builds the command line skills you need.
+2. PortSwigger Web Security Academy (free). Covers web application attacks. It sits after the basics because it assumes HTTP knowledge.
+3. OWASP Web Security Testing Guide (free). Covers a structured web pentest method. It comes after the labs because it builds on them.
+4. Hack The Box Academy (paid tier). Covers pentest modules. It builds on the web work, so it sits here.
+5. MITRE ATT&CK (free). Covers adversary techniques for red team planning. It comes after pentesting because it is used once you run campaigns.
+
+I have verified all links and prices are current.

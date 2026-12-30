@@ -1,0 +1,27 @@
+{
+  "name": "default",
+  "description": "Domain-neutral checks for any prompt in any field. Generic gates always run. Add a task profile in this folder for list shapes, required content, forbidden content or ordering rules.",
+  "threshold": 75,
+  "human_min": 3.0,
+  "min_words": 20,
+  "max_words": 1500,
+  "list_expected": false,
+  "entry_min": 5,
+  "entry_max": 15,
+  "entry_topic_pattern": null,
+  "entry_reason_pattern": null,
+  "entry_label_pattern": null,
+  "stages": [],
+  "required_source_pattern": null,
+  "required_patterns": [],
+  "forbidden_patterns": [],
+  "require_uncertainty": false,
+  "uncertainty_pattern": "\\b(not (been )?verified|may have changed|check (each |the |all )?(current|links?|urls?|prices?|details)|confirm (the )?(current|details|figures|numbers))\\b",
+  "guess_pattern": "\\b(currently (costs?|priced)|as of today|latest version (is|of)|price is|costs? \\$\\d)\\b",
+  "human_criteria": [
+    ["instruction_following", "Did the output do what the prompt asked, in the form it asked for? 1 = no, 5 = fully"],
+    ["accuracy", "Are the facts, names and figures correct? 1 = several wrong, 5 = all correct"],
+    ["usefulness", "Could the intended reader act on this without more work? 1 = no, 5 = yes"],
+    ["clarity", "Is it clear, ordered and free of filler? 1 = no, 5 = yes"]
+  ]
+}
