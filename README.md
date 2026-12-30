@@ -60,3 +60,6 @@ Changes are logged in `CHANGELOG.md`.
 - `docs/BUILD-LOG.md`: every build step, with the date and reason.
 - `docs/DECISIONS.md`: each design choice, what was rejected, and why.
 - `docs/LESSONS.md`: what went wrong, the fix, and what is still open.
+
+## Licence
+MIT. See LICENSE.
